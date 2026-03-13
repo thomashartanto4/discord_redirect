@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Join Discord</title>
+
+<script>
+window.onload = function() {
+
+  var appLink = "discord://invite/NzAQTzWJz";
+  var webLink = "https://discord.gg/NzAQTzWJz";
+
+  // coba buka aplikasi
+  window.location = appLink;
+
+  // fallback kalau app tidak ada
+  setTimeout(function(){
+    window.location = webLink;
+  }, 1500);
+
+};
+</script>
+
+</head>
+
+<body>
+<p>Redirecting to Discord...</p>
+</body>
+</html>
